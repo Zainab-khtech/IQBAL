@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html, body, #root { height: 100%; margin: 0; }
+body {
+  font-family: 'Plus Jakarta Sans', Inter, system-ui, sans-serif;
+  color: #243B53;
+  background: radial-gradient(ellipse at 50% 40%, #F8FAFC 0%, #DCEBFA 62%, #DCD7F5 135%);
+  overflow: hidden;
+}
